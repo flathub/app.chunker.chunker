@@ -45,8 +45,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/HiveGamesOSS/Chunker
-        tag: 1.21.0
-        commit: 50aaf6d82e8b68929279161b790d95fdddfe0a40
+        tag: 1.22.1
+        commit: 2014cb74f8bcf8376df0141b9d88a2552d21ad3a
         x-checker-data:
           type: git
           version-scheme: semantic
