@@ -64,73 +64,31 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.jar",
-    "sha512": "6923d1b826e3723a9d58b092626045bdbac48dd91e758b3b78164de31105035343145d14c20a00b62658b7d1dff2a5cfb7475b200cc630dcd967c4732c2628ee",
-    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.2.4",
-    "dest-filename": "caffeine-3.2.4.jar"
+    "url": "https://plugins.gradle.org/m2/com/github/ben-manes/caffeine/caffeine/3.3.1/caffeine-3.3.1.jar",
+    "sha512": "6cd5efc3f2d4aa58b1f0f68503347a730594a9d308290e94a1cd2a01a1ab0755447e305b08370ed6b66311583e6728c6358c139808cd0a3db4801db7311f9675",
+    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.3.1",
+    "dest-filename": "caffeine-3.3.1.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.module",
-    "sha512": "9e0c18569975a3aa5e707ae0cfccca92d3c055e5fe37e7913df02b50230098595edb83178b681a6b7fb25bc36c879884b4e3ed140c339c332bf17ca073ec087d",
-    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.2.4",
-    "dest-filename": "caffeine-3.2.4.module"
+    "url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.1/caffeine-3.3.1.module",
+    "sha512": "a3a8f796036e2819b8fabfd82f3a005a413ba082fba27ce293d44b24628970a19367579299cae3793efdc260664136e15477467de83bd920890ec14f864e7877",
+    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.3.1",
+    "dest-filename": "caffeine-3.3.1.module"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/github/ben-manes/caffeine/caffeine/3.2.4/caffeine-3.2.4.pom",
-    "sha512": "73895089c223a58645252ee81bd06eb7c5c263494109f4c78e0bdc8b96d538fa5dd26eb951cda68f3398507ab9e882874416c74fcc20b54282becd73aefaace5",
-    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.2.4",
-    "dest-filename": "caffeine-3.2.4.pom"
+    "url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.1/caffeine-3.3.1.pom",
+    "sha512": "0182da02e93942899d54c1708f5021da6cbb0936299700d09a502a794120cd25e30e1aa55174f5451a2852c66205e2483e54487a11068fab909b2f0f06485da1",
+    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.3.1",
+    "dest-filename": "caffeine-3.3.1.pom"
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.0/caffeine-3.3.0.jar",
-    "sha512": "326c53cd70527c0bc32d4d14d5edd14c6b4ee658c8bf2a98f8db9491c11cf9b7903522d417f4a33580ef9ea5133daacf63a2a0f36c91b3e9aeee61adb16b3c02",
-    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.3.0",
-    "dest-filename": "caffeine-3.3.0.jar"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.0/caffeine-3.3.0.module",
-    "sha512": "a28276daab1593dd7e717b230ba765cab6ec02080d59520d7c56683fd548221c0279f8991c931eb2f87966d4f55c23ff41beafe3eaedf4256bd637d6dbdc6184",
-    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.3.0",
-    "dest-filename": "caffeine-3.3.0.module"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/github/ben-manes/caffeine/caffeine/3.3.0/caffeine-3.3.0.pom",
-    "sha512": "49ea84dde410796e8fc132d9e11e2ccb216fb391a152e9552a191864089d7b22677f27e24cca2517325aa9dee8f57460de98795ec808f4f6cb0db79f5ebd4b05",
-    "dest": "./offline-repository/com/github/ben-manes/caffeine/caffeine/3.3.0",
-    "dest-filename": "caffeine-3.3.0.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.14.0/gson-parent-2.14.0.pom",
-    "sha512": "8f2498a254bcb6aa92563a3fdec533039055e1559a91a49be354b1cc4ffb39de2623a2c590308930d34eddf929567463baeafa0e91baf98c2bb0495260bba8d4",
-    "dest": "./offline-repository/com/google/code/gson/gson-parent/2.14.0",
-    "dest-filename": "gson-parent-2.14.0.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom",
+    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson-parent/2.15.0/gson-parent-2.15.0.pom",
     "sha512": "9c67e46232e2a402421e15cca55e67afab56330e1557e2de1e963c2f111b0b47d8ca08224232696b9b36b8add161f576fe62d17470717774ac13935b07eb3bca",
     "dest": "./offline-repository/com/google/code/gson/gson-parent/2.15.0",
     "dest-filename": "gson-parent-2.15.0.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.jar",
-    "sha512": "d040d19a47ca2df33365493f9813a1d0a40b91685f7d87ca445b98d37b4c1b801314aef87940dc8b43dd1b0b96f6d5e6e4296778bf1af8dbfb1091425b37da21",
-    "dest": "./offline-repository/com/google/code/gson/gson/2.14.0",
-    "dest-filename": "gson-2.14.0.jar"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.14.0/gson-2.14.0.pom",
-    "sha512": "e4658b6de3de50bd47a79fe9ca7d6795d78e7d5223782db95ef23aaf4c5f878b81a09ef7096f9888d2e84e5d112ee437c9c85e9153c507b7c21bd6bd88dadb26",
-    "dest": "./offline-repository/com/google/code/gson/gson/2.14.0",
-    "dest-filename": "gson-2.14.0.pom"
   },
   {
     "type": "file",
@@ -141,7 +99,7 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/code/gson/gson/2.15.0/gson-2.15.0.pom",
+    "url": "https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.15.0/gson-2.15.0.pom",
     "sha512": "0c491637a27d0e269e515c125fa1e9f00d0fbc357aea3cc8a2424b16aebb977a0994dee5fba4887db1689da3a55b6751bb9cfd481f5e0e8afffefa88e3968cd5",
     "dest": "./offline-repository/com/google/code/gson/gson/2.15.0",
     "dest-filename": "gson-2.15.0.pom"
@@ -155,27 +113,6 @@
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.48.0/error_prone_annotations-2.48.0.pom",
-    "sha512": "4cb77580d42df91619e267b7e5080f45b6ef2b2a7f4bd25526d7682ca67eb4e50d8f53f92605fa997dca0f7082253192d02a2a5358fafcc2e05b60719ebc709e",
-    "dest": "./offline-repository/com/google/errorprone/error_prone_annotations/2.48.0",
-    "dest-filename": "error_prone_annotations-2.48.0.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.49.0/error_prone_annotations-2.49.0.pom",
-    "sha512": "76af37a2c966200577ea2e3b1c95b5a5c84391762fa51d9802bb85d75b588c9596d5906e7796d5ea5a010564991731547ff254fda260983fb9f74932d091aecf",
-    "dest": "./offline-repository/com/google/errorprone/error_prone_annotations/2.49.0",
-    "dest-filename": "error_prone_annotations-2.49.0.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.jar",
-    "sha512": "f867b1a1fbc057fcfc37c2fa86082f5965ad6a1c45373eac6cfa6ec058cedbf7b348ab4f3d4fea2d4d105ecc401c14f24d9b16f344507e126a221d50532cb8b2",
-    "dest": "./offline-repository/com/google/errorprone/error_prone_annotations/2.50.0",
-    "dest-filename": "error_prone_annotations-2.50.0.jar"
-  },
-  {
-    "type": "file",
     "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.50.0/error_prone_annotations-2.50.0.pom",
     "sha512": "ee01bc4f864400ab1d2eebf7488fb3dae05735dcaada63481f4a6d341c7ba58a6f91065ce67da645c7830f3f059561871d58ff4e4d09eac21715de010eb1d0a6",
     "dest": "./offline-repository/com/google/errorprone/error_prone_annotations/2.50.0",
@@ -183,17 +120,17 @@
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.48.0/error_prone_parent-2.48.0.pom",
-    "sha512": "e8d1088ae2fa57b87a117649bfe32a625c17b151fc793e460f94d13c913e5998df2b48e18e4b1d3da640fdfd62c4729fed429eda48d1f8d2437b5c798f7e5729",
-    "dest": "./offline-repository/com/google/errorprone/error_prone_parent/2.48.0",
-    "dest-filename": "error_prone_parent-2.48.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar",
+    "sha512": "43b7708a96b064d86eb41d52370152bd76dc090ec1e010cc1ef9e8f17280cc9116c228c4de2e3d02c3302b1e01e8fded6fcaf2e2c79e8c2131d5b9dd59c342e3",
+    "dest": "./offline-repository/com/google/errorprone/error_prone_annotations/2.52.0",
+    "dest-filename": "error_prone_annotations-2.52.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/errorprone/error_prone_parent/2.49.0/error_prone_parent-2.49.0.pom",
-    "sha512": "186dc21ded2cbccc946332542d2bf858f3fa16d9e7dcf64b032adeae7ac2d3887b950b6c6a5b9956fe4bafa4c8569dac551dbbe5ba65870e1d245ae1c45735a3",
-    "dest": "./offline-repository/com/google/errorprone/error_prone_parent/2.49.0",
-    "dest-filename": "error_prone_parent-2.49.0.pom"
+    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.pom",
+    "sha512": "a15ec771108efd5db112f009cdeee3973bae01f190bcc6460bd49ea3a4aa7722cd6e19fb1351d584b14cffb752698df30b6ce8ded82f7d1db18d19fb69cc4c7c",
+    "dest": "./offline-repository/com/google/errorprone/error_prone_annotations/2.52.0",
+    "dest-filename": "error_prone_annotations-2.52.0.pom"
   },
   {
     "type": "file",
@@ -201,6 +138,13 @@
     "sha512": "52e5b1568893e212c1d09d41806a2f79249552ce1dfc82bd547e1301fabe17bf60afdcb2dcc479b04a99419319912c9facf1fc6e4ed82185a1c2758c5e32bbd3",
     "dest": "./offline-repository/com/google/errorprone/error_prone_parent/2.50.0",
     "dest-filename": "error_prone_parent-2.50.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.52.0/error_prone_parent-2.52.0.pom",
+    "sha512": "aab027ea347202ac09ab6fc16e008808adcd44cb0cdab7571a28dc37038f73127d20c3d0e5ced1ed1d0668eb99959b0bcfde299695540ab74ffcedee6719a737",
+    "dest": "./offline-repository/com/google/errorprone/error_prone_parent/2.52.0",
+    "dest-filename": "error_prone_parent-2.52.0.pom"
   },
   {
     "type": "file",
@@ -232,10 +176,10 @@
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.7.1-jre/guava-parent-33.7.1-jre.pom",
-    "sha512": "a0782a863f56dd7997e9ecd2160b99ea0d0a869e99b10ca2ac976e0c2df03687769c7b62c4cd6a13ce661660b24b823f5f68cdedd648ac2a61618224251027a6",
-    "dest": "./offline-repository/com/google/guava/guava-parent/33.7.1-jre",
-    "dest-filename": "guava-parent-33.7.1-jre.pom"
+    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.8.0-jre/guava-parent-33.8.0-jre.pom",
+    "sha512": "1ad49646312debfc7a8f126ce9094dea4a2d2e20aa29424c4ca9186f2fdc1286d6c98e7ecace6243fb64161a592be11d66e9b852e3e0d87db599e2cae477aa81",
+    "dest": "./offline-repository/com/google/guava/guava-parent/33.8.0-jre",
+    "dest-filename": "guava-parent-33.8.0-jre.pom"
   },
   {
     "type": "file",
@@ -246,31 +190,31 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/guava/guava/33.6.0-jre/guava-33.6.0-jre.pom",
-    "sha512": "0b6b707a8aaf67ccf87aefc165c9c39afeaff2604eb7105de82bbb00ffd12f015c5dca8786c347e6249e829938deed3aaa95597502309aaa15682202ea9b7dd0",
-    "dest": "./offline-repository/com/google/guava/guava/33.6.0-jre",
-    "dest-filename": "guava-33.6.0-jre.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.jar",
-    "sha512": "b4f274ef89218b5d541e194024431a8ddbebf476f3b7537e9095d78876b51dafa1ed567c4c26822cd3f4062fa443ec1abaca1cbb3126e5128f03084c3814912b",
-    "dest": "./offline-repository/com/google/guava/guava/33.7.1-jre",
-    "dest-filename": "guava-33.7.1-jre.jar"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.module",
-    "sha512": "5ea47bb9d33647d900cb56c07dcd6da4c359394c1c099371f795b1c9c0df9615101c54ac46346d04083265ce545fe6c353b41571ba6501a25cda3b81ff991fb4",
-    "dest": "./offline-repository/com/google/guava/guava/33.7.1-jre",
-    "dest-filename": "guava-33.7.1-jre.module"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.pom",
+    "url": "https://plugins.gradle.org/m2/com/google/guava/guava/33.7.1-jre/guava-33.7.1-jre.pom",
     "sha512": "d156426faa3840060f6940ec5c160dc108ad3f30c72974a922f719900ce1fa8bec24404c24aae0fa0e686fa35694b372312219dc42025bc796d71024d9a2e548",
     "dest": "./offline-repository/com/google/guava/guava/33.7.1-jre",
     "dest-filename": "guava-33.7.1-jre.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar",
+    "sha512": "ef92dc2efc21f7e6a453ca3a905e25853e1fc375a5ec51b375815f55ea72248a062534a8961d756ea1de7d95f1b8d0eca5a2dc32aeaebea6f0c808e00c476c82",
+    "dest": "./offline-repository/com/google/guava/guava/33.8.0-jre",
+    "dest-filename": "guava-33.8.0-jre.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.module",
+    "sha512": "f879f9b5334fba03436dd78ab92e74eb722c6fad8a4d1b77712e094e04047fb85b37d2bc3000b5b88a31609db1f282011d0bb014178ef851f98e0a8923e73385",
+    "dest": "./offline-repository/com/google/guava/guava/33.8.0-jre",
+    "dest-filename": "guava-33.8.0-jre.module"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.pom",
+    "sha512": "24178c4fd1adb6c64fb1e8038f04c96c42a20b5a8b63bb0a99848e86fb594a271031b4e6317a6153daa2bf7fb1507e73e6c33e1bf995ffc45a1650709c66e770",
+    "dest": "./offline-repository/com/google/guava/guava/33.8.0-jre",
+    "dest-filename": "guava-33.8.0-jre.pom"
   },
   {
     "type": "file",
@@ -372,38 +316,38 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/palantir/git-version/com.palantir.git-version.gradle.plugin/5.1.0/com.palantir.git-version.gradle.plugin-5.1.0.pom",
-    "sha512": "d7bbdd490273094a334d0dac7c2834197630d62d2afa70a1be1eb5c4cc2c3a3c73553bc69c2f42ebf2c54093746fa888bb342d36ecbe89abb6729a8e4a9dd3b3",
-    "dest": "./offline-repository/com/palantir/git-version/com.palantir.git-version.gradle.plugin/5.1.0",
-    "dest-filename": "com.palantir.git-version.gradle.plugin-5.1.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/palantir/git-version/com.palantir.git-version.gradle.plugin/5.2.0/com.palantir.git-version.gradle.plugin-5.2.0.pom",
+    "sha512": "9ddaf349563b6ffaac78a22f0af977c51c24c31f24f9f4dd4adbcce2e9d7ae6cbfd6ef161c94d4ced2c3524c75d6ac153ecf30eb893c1fdf84e7310e33581d26",
+    "dest": "./offline-repository/com/palantir/git-version/com.palantir.git-version.gradle.plugin/5.2.0",
+    "dest-filename": "com.palantir.git-version.gradle.plugin-5.2.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/gitversion/gradle-git-version/5.1.0/gradle-git-version-5.1.0.jar",
-    "sha512": "0725c85e2eba15881e5193b788f75730cf39b566d9f4dc9d29cd7256262aa788c07d18736da854b770875851b20a96dd75ca7f894e56f7405532ce49e01bdbe2",
-    "dest": "./offline-repository/com/palantir/gradle/gitversion/gradle-git-version/5.1.0",
-    "dest-filename": "gradle-git-version-5.1.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/gitversion/gradle-git-version/5.2.0/gradle-git-version-5.2.0.jar",
+    "sha512": "7dc2628fdd7df9c464648f76ca77b1b07005f48fa8327643c86140cbea03d53553ddb6a46a2b497854773a7e96ce9d55d1283210cdfb069d2640563c88b3e9a4",
+    "dest": "./offline-repository/com/palantir/gradle/gitversion/gradle-git-version/5.2.0",
+    "dest-filename": "gradle-git-version-5.2.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/gitversion/gradle-git-version/5.1.0/gradle-git-version-5.1.0.pom",
-    "sha512": "d95938a9fbef7215e370e7cdecfe4b1d320ed59cc334270fc9fde9b81ea9971bcee65d95e66b0bb4e683b05b91f2f75957181737f3bfcd10126dad78e6df20fd",
-    "dest": "./offline-repository/com/palantir/gradle/gitversion/gradle-git-version/5.1.0",
-    "dest-filename": "gradle-git-version-5.1.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/gitversion/gradle-git-version/5.2.0/gradle-git-version-5.2.0.pom",
+    "sha512": "07b7412a3bbbe74d70026d3cc3b11c4ce5bc6e7425ce5cac5a5db87447a8c3c17efe0d9864e461c05161702fe05829040c28cf86b1b0e1e9bf71e373bbd09146",
+    "dest": "./offline-repository/com/palantir/gradle/gitversion/gradle-git-version/5.2.0",
+    "dest-filename": "gradle-git-version-5.2.0.pom"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/utils/environment-variables/0.28.0/environment-variables-0.28.0.jar",
-    "sha512": "8c8a8e62b38826c8e3a9ee52b26a52da9284e08d71d9997e2fa8e50d25bc18e57a17ee78b050b85eaa5ab845e455a6d6b54060ad9f8ef9b8a23cf143b2013970",
-    "dest": "./offline-repository/com/palantir/gradle/utils/environment-variables/0.28.0",
-    "dest-filename": "environment-variables-0.28.0.jar"
+    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/utils/environment-variables/0.31.0/environment-variables-0.31.0.jar",
+    "sha512": "2c9be6e6f012769c9550e14ce97d473bd64f80997c2b855fd31f8a457ca453291ea83265d3a83d7b104079c9f014c95b00397d944b64ca3f6dbb60ff3f79dd45",
+    "dest": "./offline-repository/com/palantir/gradle/utils/environment-variables/0.31.0",
+    "dest-filename": "environment-variables-0.31.0.jar"
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/utils/environment-variables/0.28.0/environment-variables-0.28.0.pom",
-    "sha512": "2e1d227df7fe68e4092e032c7b622ef30e03ab086fed38346556d4fc062e8cf577d0e21c321d7b22cc254c2f49fb8570ca36665d3ad74e4b7bfd69e835dbc9df",
-    "dest": "./offline-repository/com/palantir/gradle/utils/environment-variables/0.28.0",
-    "dest-filename": "environment-variables-0.28.0.pom"
+    "url": "https://plugins.gradle.org/m2/com/palantir/gradle/utils/environment-variables/0.31.0/environment-variables-0.31.0.pom",
+    "sha512": "dcb1aa1bb5b546ada90198beab14776066f4a1630b20c7215fafc1d259552355099fd1cc0809ceac29f9f673da08475dd6da383907e1cc6b0369aaf370778a01",
+    "dest": "./offline-repository/com/palantir/gradle/utils/environment-variables/0.31.0",
+    "dest-filename": "environment-variables-0.31.0.pom"
   },
   {
     "type": "file",
@@ -628,6 +572,13 @@
     "sha512": "25e43253bdd776fc620a45df322987f8b5f2629d195bd76cee896effdbebd34d9f3179fe0f7078f0b57ac5623924544740ddb15383997e22881689875db581ec",
     "dest": "./offline-repository/org/apache/commons/commons-lang3/3.20.0",
     "dest-filename": "commons-lang3-3.20.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/apache/commons/commons-lang3/3.21.0/commons-lang3-3.21.0.pom",
+    "sha512": "9e925cdfaa5720f657a05ba29b9a142af03504ec0d0cbfe2937f6db984764805aec7dbeaf096c744ca8f00241afd865c0cd3ff4cf277a79b2fbe102d5dba93b3",
+    "dest": "./offline-repository/org/apache/commons/commons-lang3/3.21.0",
+    "dest-filename": "commons-lang3-3.21.0.pom"
   },
   {
     "type": "file",
@@ -876,10 +827,10 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/immutables/value/2.12.2/value-2.12.2.pom",
-    "sha512": "f629e74e342e0c98861c09cc8f981190166e092620e132238cbad848e54c80e3046dc5e35e4aa7595997a7681fb30c09642021830f861779daadec762199ca19",
-    "dest": "./offline-repository/org/immutables/value/2.12.2",
-    "dest-filename": "value-2.12.2.pom"
+    "url": "https://plugins.gradle.org/m2/org/immutables/value/2.12.3/value-2.12.3.pom",
+    "sha512": "67728f0eab6baa22b6b1c8386cbcdf544368c271b8a8ffb4f95e74c4f901c45a4fd5c5262160c0521486852fa7757d0ba24a4158084fd2191a6bf2598f9682f6",
+    "dest": "./offline-repository/org/immutables/value/2.12.3",
+    "dest-filename": "value-2.12.3.pom"
   },
   {
     "type": "file",
@@ -953,6 +904,13 @@
   },
   {
     "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-common/2.4.21/kotlin-stdlib-common-2.4.21.pom",
+    "sha512": "d5a70786c1905dddab9a8dc920c41664b81f95c622dcac7d8495eca4f7c7b9aa83078f437d90e7930c767f966e957a99a0b238fdca22ca46d5670d160a974565",
+    "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib-common/2.4.21",
+    "dest-filename": "kotlin-stdlib-common-2.4.21.pom"
+  },
+  {
+    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0/kotlin-stdlib-jdk7-1.8.0.pom",
     "sha512": "f18fd89c03d5abccf2eb2a8306044dc505e29a2bb97e2d8afdd102d7d8c42908494182daa6133e8dceb221c8bcb9a52f62c7a7232c6657abb9c91c77b2a65af7",
     "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib-jdk7/1.8.0",
@@ -967,13 +925,6 @@
   },
   {
     "type": "file",
-    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.10/kotlin-stdlib-2.4.10.jar",
-    "sha512": "2214a0acb80919a40f3d45416e9c22f7fd32a6c63b70d3b7435a66d9f729dd5e77c40081b549ce570cea4c2c87b261069b575e515376033b35cb969b2faa3d3d",
-    "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.10",
-    "dest-filename": "kotlin-stdlib-2.4.10.jar"
-  },
-  {
-    "type": "file",
     "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.10/kotlin-stdlib-2.4.10.module",
     "sha512": "c2e2e6cb6e89043e507305d3b044bafb13282b90856ff59a8ea785e4d229f1d6d24a0ca242bb990f1c65eb4b67287bf7349558dfa81594b4c7160645ccadaa42",
     "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.10",
@@ -985,6 +936,27 @@
     "sha512": "9191ac9ff5eeccbe5cbabd6ad3d07f00e5911a9af2828d384908352a06c79a5bba4b8d91a55c160195ad595e77f43be26011d01c590ae4a9183b7026402dc918",
     "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.10",
     "dest-filename": "kotlin-stdlib-2.4.10.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.jar",
+    "sha512": "ddb4bd429a33d7a007f71c0f82e420bab314ee86367df1bd9c2399ccc22a2d2f820b8f0934fb39cfc6477d1d23c68e3edda3c7613fe3aa0b62372e4ee97f85b5",
+    "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.21",
+    "dest-filename": "kotlin-stdlib-2.4.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.module",
+    "sha512": "eabd6adc38c3339d50d24a827698a7088ffefedd80f4bed2b5b8b94762a6a630a98582a756ef661f95695b53e955aa1f0a94de985c9b445f67b56929b1c97c38",
+    "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.21",
+    "dest-filename": "kotlin-stdlib-2.4.21.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.pom",
+    "sha512": "1aab1fa73ed54c17bd27716a9f75891ae93ed1d298311118854094c82092f854a55ffebc8c9cdb620e625dfa02fb91f070cd64cb2d6bb85abb84482716a6897d",
+    "dest": "./offline-repository/org/jetbrains/kotlin/kotlin-stdlib/2.4.21",
+    "dest-filename": "kotlin-stdlib-2.4.21.pom"
   },
   {
     "type": "file",
