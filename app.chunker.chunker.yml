@@ -6,7 +6,7 @@ base-version: "26.08"
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - "org.freedesktop.Sdk.Extension.openjdk17"
-  - "org.freedesktop.Sdk.Extension.node24"
+  - "org.freedesktop.Sdk.Extension.node26"
 command: app.chunker.chunker
 finish-args:
   - --socket=wayland
@@ -22,12 +22,12 @@ modules:
     buildsystem: simple
     build-commands:
       - "/usr/lib/sdk/openjdk17/install.sh"
-      - "/usr/lib/sdk/node24/enable.sh"
+      - "/usr/lib/sdk/node26/enable.sh"
   - name: chunker
     buildsystem: simple
     build-options:
      env:
-        PATH: /app/bin:/usr/bin:/usr/lib/sdk/node24/bin:/usr/lib/sdk/openjdk17/bin
+        PATH: /app/bin:/usr/bin:/usr/lib/sdk/node26/bin:/usr/lib/sdk/openjdk17/bin
         JAVA_HOME: /usr/lib/sdk/openjdk17/jvm/openjdk-17
         XDG_CACHE_HOME: /run/build/chunker/flatpak-node/cache
     build-commands:
