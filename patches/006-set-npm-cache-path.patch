@@ -1,8 +1,8 @@
 diff --git a/app/build.gradle.kts b/app/build.gradle.kts
-index fda079ee2d..8956a072a7 100644
+index 958d97f35d..a7afa982bd 100644
 --- a/app/build.gradle.kts
 +++ b/app/build.gradle.kts
-@@ -35,7 +35,7 @@
+@@ -34,7 +34,7 @@
  tasks.register<NpmTask>("installDependencies") {
      group = "build"
      description = "Install npm dependencies"

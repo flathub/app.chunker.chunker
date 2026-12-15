@@ -6,7 +6,7 @@ base-version: "26.08"
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - "org.freedesktop.Sdk.Extension.openjdk17"
-  - "org.freedesktop.Sdk.Extension.node24"
+  - "org.freedesktop.Sdk.Extension.node26"
 command: app.chunker.chunker
 finish-args:
   - --socket=wayland
@@ -22,12 +22,12 @@ modules:
     buildsystem: simple
     build-commands:
       - "/usr/lib/sdk/openjdk17/install.sh"
-      - "/usr/lib/sdk/node24/enable.sh"
+      - "/usr/lib/sdk/node26/enable.sh"
   - name: chunker
     buildsystem: simple
     build-options:
      env:
-        PATH: /app/bin:/usr/bin:/usr/lib/sdk/node24/bin:/usr/lib/sdk/openjdk17/bin
+        PATH: /app/bin:/usr/bin:/usr/lib/sdk/node26/bin:/usr/lib/sdk/openjdk17/bin
         JAVA_HOME: /usr/lib/sdk/openjdk17/jvm/openjdk-17
         XDG_CACHE_HOME: /run/build/chunker/flatpak-node/cache
     build-commands:
@@ -45,8 +45,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/HiveGamesOSS/Chunker
-        tag: 1.21.0
-        commit: 50aaf6d82e8b68929279161b790d95fdddfe0a40
+        tag: 1.22.1
+        commit: 2014cb74f8bcf8376df0141b9d88a2552d21ad3a
         x-checker-data:
           type: git
           version-scheme: semantic
@@ -62,8 +62,8 @@ modules:
           - patches/006-set-npm-cache-path.patch
           - patches/007-disable-electron-checksum-verification.patch
       - type: file
-        url: "https://services.gradle.org/distributions/gradle-9.8.0-bin.zip"
-        sha256: "bafd5ce9cfaea0fbccfdc8439a1ac42fbd4cd9c89dc9a988228d8a2639a58e6c"
+        url: "https://services.gradle.org/distributions/gradle-9.9.0-bin.zip"
+        sha256: "0b00b0ffe07c4d4789c12d4935a44a7057d55774b7540bd4a3f76f336deb177a"
         dest: "gradle/wrapper"
         dest-filename: "gradle-bin.zip"
       - cli-dependencies-sources.json
