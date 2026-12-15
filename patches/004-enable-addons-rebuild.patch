@@ -1,5 +1,5 @@
 diff --git a/app/electron/package.json b/app/electron/package.json
-index e15240117a..1a2b3a58fe 100644
+index a8d590c215..952d7ff970 100644
 --- a/app/electron/package.json
 +++ b/app/electron/package.json
 @@ -21,7 +21,7 @@
